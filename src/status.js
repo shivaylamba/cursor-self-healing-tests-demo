@@ -1,3 +1,3 @@
 export function getServiceStatus() {
-  return "loading";
+  return "ready";
 }
