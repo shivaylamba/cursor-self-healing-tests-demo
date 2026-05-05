@@ -1,0 +1,12 @@
+{
+  "name": "cursor-self-healing-tests-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node test/status.test.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
